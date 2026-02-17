@@ -1,6 +1,121 @@
 </main>
-    <footer class="footer">
-        <p>&copy; 2026 Md Osama | Chandigarh University Alumnus | Patent No: 202411050218</p>
-    </footer>
+
+<footer class="footer">
+    <div class="footer-links">
+        <a href="#" title="LinkedIn">LinkedIn</a>
+        <a href="#" title="GitHub">GitHub</a>
+        <a href="#" title="Portfolio">Portfolio</a>
+    </div>
+
+    <p>&copy; 2026 Md Osama | Electrical Systems Analyst</p>
+    <p style="font-size: 0.7rem; opacity: 0.6;">
+        Built for IEC & IEEE Compliance Testing
+    </p>
+</footer>
+
 </body>
 </html>
+
+<style>
+
+/* =============================== */
+/* STICKY FOOTER FULL PAGE LAYOUT */
+/* =============================== */
+
+html, body {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1 0 auto;   /* Push footer to bottom */
+}
+
+/* =============================== */
+/* FOOTER STYLING */
+/* =============================== */
+
+.footer {
+    flex-shrink: 0;
+    background: rgba(2, 12, 27, 0.95);
+    border-top: 1px solid rgba(100, 255, 218, 0.1);
+    padding: 2rem 5%;
+    text-align: center;
+    margin-top: 40px;
+    backdrop-filter: blur(6px);
+}
+
+.footer p {
+    color: #8892b0;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.85rem;
+    margin: 6px 0;
+}
+
+/* Footer Links */
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    margin-bottom: 14px;
+}
+
+.footer-links a {
+    color: #64ffda;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: all 0.25s ease;
+}
+
+.footer-links a:hover {
+    transform: translateY(-3px);
+    color: #ffffff;
+}
+
+/* =============================== */
+/* MOBILE RESPONSIVE FOOTER */
+/* =============================== */
+
+@media (max-width: 768px) {
+    .footer {
+        padding: 1.6rem 1.2rem;
+    }
+
+    .footer-links {
+        gap: 16px;
+        flex-wrap: wrap;
+    }
+
+    .footer-links a {
+        font-size: 0.9rem;
+    }
+
+    .footer p {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer {
+        padding: 1.4rem 1rem;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .footer-links a {
+        font-size: 0.85rem;
+    }
+
+    .footer p {
+        font-size: 0.75rem;
+    }
+}
+
+</style>

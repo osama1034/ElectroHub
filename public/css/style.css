@@ -139,3 +139,100 @@ button:hover {
     border-left: 4px solid var(--accent);
     border-radius: 0 4px 4px 0;
 }
+/* ============================= */
+/* 📱 MOBILE RESPONSIVE DESIGN  */
+/* ============================= */
+
+/* Tablets */
+@media (max-width: 1024px) {
+    .nav-links {
+        gap: 25px;
+    }
+
+    .card {
+        margin: 2rem 20px;
+        padding: 2rem;
+    }
+}
+
+/* Large Phones */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 1rem 20px;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .logo {
+        font-size: 1.3rem;
+    }
+
+    .card {
+        margin: 1.5rem 15px;
+        padding: 1.8rem;
+    }
+}
+
+/* Mobile Phones */
+@media (max-width: 600px) {
+
+    /* Stack navbar */
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .nav-links a {
+        font-size: 0.85rem;
+    }
+
+    /* Card full width */
+    .card {
+        margin: 1rem 10px;
+        padding: 1.5rem;
+        border-radius: 10px;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+    }
+
+    h3 {
+        font-size: 1.1rem;
+    }
+
+    input, select {
+        padding: 11px;
+        font-size: 0.95rem;
+    }
+
+    button {
+        padding: 13px;
+        font-size: 0.95rem;
+    }
+}
+
+/* Small Phones */
+@media (max-width: 400px) {
+    .logo {
+        font-size: 1.1rem;
+    }
+
+    .nav-links a {
+        font-size: 0.8rem;
+    }
+
+    .card {
+        padding: 1.2rem;
+    }
+}
