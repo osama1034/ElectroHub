@@ -1,0 +1,40 @@
+<%- include('partials/header') %>
+
+<div class="card wide reveal">
+    <h2>📉 Voltage Drop Analysis</h2>
+    <form action="/voltage-drop" method="POST">
+        <div class="form-group">
+            <label>Phase System:</label>
+            <select name="phase">
+                <option value="1">Single Phase (2-Wire)</option>
+                <option value="3">Three Phase (3/4-Wire)</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Cable Area(mm<sup>2</sup>):</label>
+            <input type="number" step="0.5" name="area" placeholder="e.g., 4, 6, 10" required>
+        </div>
+
+        <div class="form-group">
+            <label>Load Current (Amps):</label>
+            <input type="number" step="0.1" name="current" required>
+        </div>
+
+        <div class="form-group">
+            <label>Distance (Meters):</label>
+            <input type="number" name="length" required>
+        </div>
+
+        <button type="submit" class="btn-main">Run Calculation</button>
+    </form>
+
+    <% if (result) { %>
+        <div class="result-box">
+            <h3>Total Drop: <%= result %> Volts</h3>
+            <p>Calculated for <%= phaseType %>-Phase System</p>
+        </div>
+    <% } %>
+</div>
+
+<%- include('partials/footer') %>

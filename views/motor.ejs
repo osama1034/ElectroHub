@@ -1,0 +1,37 @@
+<%- include('partials/header') %>
+
+<div class="card reveal">
+    <h2>⚡ Motor FLA Calculator</h2>
+    
+    <form action="/motor" method="POST">
+        <div class="form-group">
+            <label>Motor Power (kW):</label>
+            <input type="number" step="0.1" name="power" placeholder="e.g. 5.5" required>
+        </div>
+
+        <div class="form-group">
+            <label>System Voltage:</label>
+            <select name="voltage">
+                <option value="415">415V (3-Phase Industrial)</option>
+                <option value="400">400V (Gulf Standard)</option>
+                <option value="230">230V (1-Phase Domestic)</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Power Factor (pf):</label>
+            <input type="number" step="0.01" name="pf" value="0.85" placeholder="0.85">
+        </div>
+
+        <button type="submit" class="btn-main">Calculate</button>
+    </form>
+
+    <% if (result) { %>
+        <div class="result-box">
+            <h3>Full Load Current: <%= result %> A</h3>
+            <p>Recommended Overload Setting: <%= (result * 1.1).toFixed(1) %> A</p>
+        </div>
+    <% } %>
+</div>
+
+<%- include('partials/footer') %>

@@ -1,0 +1,23 @@
+<%- include('partials/header') %>
+
+<div class="card reveal">
+    <h2>🔌 IEC Cable Sizer</h2>
+    
+    <form action="/cable-calc" method="POST">
+        <div class="form-group">
+            <label>Load Current (Amps):</label>
+            <input type="number" step="0.1" name="current" placeholder="e.g. 63" required>
+        </div>
+        <button type="submit" class="btn-main">Calculate Size</button>
+    </form>
+
+    <% if (result) { %>
+        <div class="result-box">
+            <h3>Use Cable Size: <span style="color: #64ffda;"><%= result %> mm²</span></h3>
+            <p><strong>Your Load:</strong> <%= current %> A</p>
+            <p><strong>Cable Capacity:</strong> <%= cableAmps %> A (includes safety factor)</p>
+        </div>
+    <% } %>
+</div>
+
+<%- include('partials/footer') %>
